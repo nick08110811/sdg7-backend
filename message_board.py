@@ -7,8 +7,8 @@ import os
 app = Flask(__name__)
 CORS(app)
 
-SUPABASE_URL = "https://nokptiydqsjfkdqvsziu.supabase.co"
-SUPABASE_KEY = "sb_secret_Zt8_T0r9I0HcO9t9xkeoUg_aVen8tAN"
+SUPABASE_URL = os.environ.get("SUPABASE_URL", "https://nokptiydqsjfkdqvsziu.supabase.co")
+SUPABASE_KEY = os.environ.get("SUPABASE_KEY", "sb_secret_Zt8_T0r9I0HcO9t9xkeoUg_aVen8tAN")
 supabase = create_client(SUPABASE_URL, SUPABASE_KEY)
 
 SEVEN_DAYS = 7 * 24 * 60 * 60

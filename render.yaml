@@ -3,4 +3,4 @@ services:
     name: sdg7-comments
     env: python
     buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn server:app
+    startCommand: gunicorn message_board:app
